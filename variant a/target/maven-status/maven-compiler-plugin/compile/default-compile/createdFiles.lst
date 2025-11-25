@@ -1,0 +1,12 @@
+com\example\variant_a\config\DatabaseConfig.class
+com\example\variant_a\entity\Category.class
+com\example\variant_a\service\ServiceLocator.class
+com\example\variant_a\resource\ItemResource.class
+com\example\variant_a\repository\CategoryRepository.class
+com\example\variant_a\resource\CategoryResource.class
+com\example\variant_a\repository\ItemRepository.class
+com\example\variant_a\dto\ItemDTO.class
+com\example\variant_a\dto\CategoryDTO.class
+com\example\variant_a\entity\Item.class
+com\example\variant_a\Application.class
+com\example\variant_a\service\TransactionManager.class
